@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNG 转 JPG 转换器 - 高清无损转换工具</title>
+    <meta name="description" content="一个简单、快速且精美的在线 PNG 转 JPG 工具。支持批量转换预览，自定义质量，完全在浏览器本地处理，安全可靠。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h1>Img<span>Morph</span></h1>
+            </div>
+            <p class="subtitle">将您的 PNG 图片瞬间转换为高品质 JPG</p>
+        </header>
+
+        <main>
+            <div class="converter-card" id="drop-zone">
+                <div class="upload-content">
+                    <div class="icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    </div>
+                    <h2>上传 PNG 文件</h2>
+                    <p>拖拽文件到这里，或者 <span>点击浏览</span></p>
+                    <input type="file" id="file-input" accept="image/png" hidden>
+                </div>
+            </div>
+
+            <div id="preview-section" class="hidden">
+                <div class="preview-card">
+                    <div class="image-container">
+                        <img id="preview-img" src="" alt="预览">
+                    </div>
+                    <div class="controls">
+                        <div class="control-group">
+                            <label for="quality-range">输出质量: <span id="quality-value">90</span>%</label>
+                            <input type="range" id="quality-range" min="1" max="100" value="90">
+                        </div>
+                        <button id="convert-btn" class="primary-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            转换并下载 JPG
+                        </button>
+                        <button id="reset-btn" class="secondary-btn">重新选择</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 ImgMorph. 100% 浏览器本地处理，保护您的隐私。</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
